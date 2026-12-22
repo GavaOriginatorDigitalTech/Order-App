@@ -76,7 +76,7 @@
             <a class="menu-tab" href="#lunch">Kotas & lunch</a>
             <a class="menu-tab" href="#supper">Supper</a>
           </div>
-          <label class="menu-search"><span aria-hidden="true">⌕</span><input id="menu-search" type="search" placeholder="Find something lekker..." aria-label="Search the menu"><kbd>/</kbd></label>
+          <label class="menu-search"><span aria-hidden="true">⌕</span><input id="menu-search" type="search" placeholder="Find something lekker..." aria-label="Search the menu"><kbd>/</kbd><button class="clear-search" id="clear-search" type="button" aria-label="Clear menu search" hidden>Clear</button></label>
         </div>
 
         <section class="menu-category" id="breakfast">
@@ -109,7 +109,7 @@
           </div>
         </section>
         <p class="menu-disclaimer"><strong>A quick heads-up:</strong> Menu items and photos are for this ordering concept. Prices, portions, ingredients and availability still need to be confirmed by the KasiPlate business. Photos are illustrative, not a promise of the exact meal served.</p>
-        <p class="no-results" id="no-results" hidden>No matches yet. Try another search.</p>
+        <p class="search-status" id="search-status" role="status" aria-live="polite"></p><p class="no-results" id="no-results" hidden>No matches yet. Try another search.</p>
       </div>
     </section>
 
