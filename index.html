@@ -1,81 +1,150 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-ZA">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#b5121b">
-  <meta name="description" content="KasiPlate — South African favourites, easy ordering in Johannesburg.">
-  <title>KasiPlate | Good food. Good times.</title>
+  <meta name="description" content="KasiPlate — South African favourites, easy to browse and build into an order in Johannesburg.">
+  <title>KasiPlate — Proper food. No fuss.</title>
   <link rel="preconnect" href="https://images.unsplash.com">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <a class="skip-link" href="#main">Skip to menu</a>
   <header class="site-header">
     <div class="wrap nav">
-      <a class="brand" href="#home" aria-label="KasiPlate home"><span class="brand-mark">K</span><span>Kasi<span class="brand-gold">Plate</span><small>GOOD FOOD. GOOD TIMES.</small></span></a>
-      <nav aria-label="Main navigation"><a href="#breakfast">Breakfast</a><a href="#lunch">Lunch</a><a href="#supper">Supper</a><a href="#how">How it works</a><a href="#contact">Contact</a></nav>
-      <a class="cart-link" href="#order">Your order <b id="cart-count">0</b></a>
+      <a class="brand" href="#home" aria-label="KasiPlate home">
+        <span class="brand-mark" aria-hidden="true">K</span>
+        <span class="brand-name">Kasi<span>Plate</span><small>PROPER FOOD. NO FUSS.</small></span>
+      </a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="#menu">Menu</a><a href="#how">How it works</a><a href="#about">About</a>
+      </nav>
+      <a class="cart-link" href="#order" aria-label="View your order">
+        <span class="cart-icon" aria-hidden="true">▣</span><span class="cart-label">Your order</span><b id="cart-count">0</b>
+      </a>
     </div>
   </header>
 
-  <main>
+  <main id="main">
     <section class="hero" id="home">
-      <div class="hero-shade"></div>
+      <div class="hero-texture" aria-hidden="true"></div>
       <div class="wrap hero-inner">
         <div class="hero-copy">
-          <span class="eyebrow">JOHANNESBURG • MADE FOR YOUR CRAVINGS</span>
-          <h1>Big flavour.<br><em>Proper</em> good food.</h1>
-          <p>From a classic kota to a hearty pap-and-wors plate, find your favourite and build your order in a few easy steps.</p>
-          <div class="hero-actions"><a class="btn btn-gold" href="#menu">Explore the menu <span>↗</span></a><a class="text-link" href="#how">How ordering works</a></div>
-          <div class="hero-note"><span>★</span> Kasi favourites, all in one place</div>
+          <span class="eyebrow"><span class="eyebrow-dot"></span> JOHANNESBURG FOOD FAVOURITES</span>
+          <h1>A little taste<br>of <em>home.</em></h1>
+          <p class="hero-lead">Kota cravings, proper pap plates and the good stuff in between. Find your feel-good meal and build your order without the runaround.</p>
+          <div class="hero-actions">
+            <a class="btn btn-gold" href="#menu">See what's cooking <span aria-hidden="true">↘</span></a>
+            <span class="hero-aside">Good food, familiar flavour.</span>
+          </div>
+          <div class="hero-proof"><span aria-hidden="true">✳</span> Built around the food we know and love.</div>
         </div>
-        <div class="hero-photo-wrap">
-          <img class="hero-photo" src="https://afternoonexpress.co.za/website/admin/UserFiles/Image/2023/Kota.jpg" alt="South African kota sandwich with chips and fillings">
-          <div class="photo-sticker"><strong>Made for</strong><span>BIG</span><strong>appetites</strong></div>
+        <div class="hero-visual">
+          <div class="hero-photo-frame">
+            <img src="https://afternoonexpress.co.za/website/admin/UserFiles/Image/2023/Kota.jpg" alt="A loaded South African kota sandwich" fetchpriority="high">
+          </div>
+          <div class="hero-label"><span>THE KASI</span><strong>CLASSIC</strong><i>✳</i></div>
+          <div class="hero-caption">Big flavour. No long story.</div>
         </div>
       </div>
+      <div class="hero-bottom-line" aria-hidden="true"><span>KOTA</span><span>•</span><span>PAP & PLATES</span><span>•</span><span>GOOD TIMES</span></div>
     </section>
 
-    <section class="quick-strip">
-      <div class="wrap strip-grid"><div><span>01</span><strong>Choose your meal</strong><small>Browse the menu</small></div><div><span>02</span><strong>Build your order</strong><small>Add your favourites</small></div><div><span>03</span><strong>Send your request</strong><small>Confirm details with the team</small></div></div>
+    <section class="how-strip" aria-label="How ordering works">
+      <div class="wrap how-strip-inner">
+        <div><span class="step-no">01</span><p><strong>Find your plate</strong><small>Browse the menu</small></p></div>
+        <span class="strip-arrow" aria-hidden="true">→</span>
+        <div><span class="step-no">02</span><p><strong>Build your order</strong><small>Add what you're feeling</small></p></div>
+        <span class="strip-arrow" aria-hidden="true">→</span>
+        <div><span class="step-no">03</span><p><strong>Check the details</strong><small>Confirm with the business</small></p></div>
+      </div>
     </section>
-
 
     <section class="menu-section" id="menu">
       <div class="wrap">
-        <div class="section-top"><div><span class="eyebrow red">THE KASIPLATE MENU</span><h2>What are you <em>feeling?</em></h2><p>Breakfast runs, lunchtime favourites and proper supper plates.</p></div><span class="menu-stamp">KASI<br>FOOD<br>ALL DAY</span></div>
-        <nav class="menu-tabs" aria-label="Menu categories"><a href="#breakfast">Breakfast</a><a href="#lunch">Lunch</a><a href="#supper">Supper & late</a></nav>
-        <section class="menu-category" id="breakfast"><div class="category-heading"><div><span class="eyebrow red">GOOD MORNING</span><h3>Breakfast <em>corner</em></h3></div><p>Start the day with something warm.</p></div><div class="menu-grid">
-          <article class="food-card"><div class="food-photo"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Magwinya(Fatcakes).JPG" alt="Golden South African amagwinya fat cakes" loading="lazy"><span class="food-tag">LOCAL FAVOURITE</span></div><div class="food-details"><div class="food-title"><h3>Fatcake / Magwinya</h3><strong>Price to confirm</strong></div><p>Fresh, golden fatcakes. Enjoy plain or ask about savoury fillings.</p><button class="add-button" data-name="Fatcake / Magwinya" data-price="0">Add to order <span>+</span></button></div></article>
-          <article class="food-card"><div class="food-photo"><img src="https://images.unsplash.com/photo-1544787219-7f47ccb76574?auto=format&fit=crop&w=1000&q=85" alt="A warm cup of tea" loading="lazy"></div><div class="food-details"><div class="food-title"><h3>Tea</h3><strong>Price to confirm</strong></div><p>A comforting cup to go with your breakfast.</p><button class="add-button" data-name="Tea" data-price="0">Add to order <span>+</span></button></div></article>
-          <article class="food-card"><div class="food-photo"><img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=1000&q=85" alt="Freshly brewed coffee" loading="lazy"></div><div class="food-details"><div class="food-title"><h3>Coffee</h3><strong>Price to confirm</strong></div><p>A fresh coffee for the morning commute or a quick break.</p><button class="add-button" data-name="Coffee" data-price="0">Add to order <span>+</span></button></div></article>
-        </div></section>
-        <section class="menu-category" id="lunch"><div class="category-heading"><div><span class="eyebrow red">LUNCH BREAK</span><h3>Kotas, plates <em>& more</em></h3></div><p>Big portions. Familiar kasi flavour.</p></div><div class="menu-grid">
-          <article class="food-card featured"><div class="food-photo"><img src="https://afternoonexpress.co.za/website/admin/UserFiles/Image/2023/Kota.jpg" alt="Loaded South African kota sandwich" loading="lazy"><span class="food-tag">KASI CLASSIC</span></div><div class="food-details"><div class="food-title"><h3>Classic Kota</h3><strong>Price to confirm</strong></div><p>Quarter-loaf street-food goodness. Ask about available fillings.</p><button class="add-button" data-name="Classic Kota" data-price="0">Add to order <span>+</span></button></div></article>
-          <article class="food-card"><div class="food-photo"><img src="https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?auto=format&fit=crop&w=1000&q=85" alt="Mince meal" loading="lazy"></div><div class="food-details"><div class="food-title"><h3>Mince Plate</h3><strong>Price to confirm</strong></div><p>Homestyle mince with your choice of pap or another available starch.</p><button class="add-button" data-name="Mince Plate" data-price="0">Add to order <span>+</span></button></div></article>
-          <article class="food-card"><div class="food-photo"><img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=1000&q=85" alt="Hearty cooked meat plate" loading="lazy"></div><div class="food-details"><div class="food-title"><h3>Liver Plate</h3><strong>Price to confirm</strong></div><p>Flavourful liver with pap and sides, subject to availability.</p><button class="add-button" data-name="Liver Plate" data-price="0">Add to order <span>+</span></button></div></article>
-          <article class="food-card"><div class="food-photo"><img src="https://images.unsplash.com/photo-1626082927389-6cd097cdc6ec?auto=format&fit=crop&w=1000&q=85" alt="Golden fried chicken" loading="lazy"></div><div class="food-details"><div class="food-title"><h3>Chicken Plate</h3><strong>Price to confirm</strong></div><p>Chicken served with pap or another available side.</p><button class="add-button" data-name="Chicken Plate" data-price="0">Add to order <span>+</span></button></div></article>
-          <article class="food-card"><div class="food-photo"><img src="https://www.royco.co.za/sites/g/files/fnmzdf1866/files/2024-09/Easy%20Chakalaka_Pap%20%26%20Wors_0.png" alt="Boerewors with pap and chakalaka" loading="lazy"></div><div class="food-details"><div class="food-title"><h3>Wors & Pap</h3><strong>Price to confirm</strong></div><p>Grilled wors with pap and a tasty side.</p><button class="add-button" data-name="Wors & Pap" data-price="0">Add to order <span>+</span></button></div></article>
-          <article class="food-card"><div class="food-photo"><img src="https://images.unsplash.com/photo-1529006557810-274b9b2fc783?auto=format&fit=crop&w=1000&q=85" alt="Shawarma wrap" loading="lazy"></div><div class="food-details"><div class="food-title"><h3>Shawarma</h3><strong>Price to confirm</strong></div><p>A generously filled wrap with savoury meat and fresh toppings.</p><button class="add-button" data-name="Shawarma" data-price="0">Add to order <span>+</span></button></div></article>
-        </div></section>
-        <section class="menu-category" id="supper"><div class="category-heading"><div><span class="eyebrow red">AFTER HOURS</span><h3>Supper & <em>late plates</em></h3></div><p>For when the day runs long and hunger shows up.</p></div><div class="menu-grid">
-          <article class="food-card"><div class="food-photo"><img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=1000&q=85" alt="Hearty beef supper plate" loading="lazy"></div><div class="food-details"><div class="food-title"><h3>Beef Stew & Pap</h3><strong>Price to confirm</strong></div><p>A hearty supper plate with a comforting, slow-cooked style.</p><button class="add-button" data-name="Beef Stew & Pap" data-price="0">Add to order <span>+</span></button></div></article>
-          <article class="food-card"><div class="food-photo"><img src="https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?auto=format&fit=crop&w=1000&q=85" alt="Chicken curry supper" loading="lazy"></div><div class="food-details"><div class="food-title"><h3>Chicken Stew Plate</h3><strong>Price to confirm</strong></div><p>Chicken in a rich savoury sauce with a choice of side.</p><button class="add-button" data-name="Chicken Stew Plate" data-price="0">Add to order <span>+</span></button></div></article>
-          <article class="food-card"><div class="food-photo"><img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=1000&q=85" alt="Hot takeaway supper" loading="lazy"></div><div class="food-details"><div class="food-title"><h3>Late-night Special</h3><strong>Ask for today's special</strong></div><p>Ask the kitchen what hot plates are available tonight.</p><button class="add-button" data-name="Late-night Special" data-price="0">Add to order <span>+</span></button></div></article>
-        </div></section>
-        <p class="menu-disclaimer">Menu ideas are grouped by breakfast, lunch and supper. Prices, portion sizes, ingredients and availability must be confirmed by the KasiPlate business. Food photos are illustrative references, not a guarantee of the exact meal served.</p>
+        <div class="section-heading">
+          <div><span class="eyebrow red-eyebrow">THE MENU</span><h2>What's the <em>move?</em></h2><p>Something for the morning, lunch break or after-hours hunger.</p></div>
+          <div class="menu-note"><span aria-hidden="true">✳</span><span>Made for<br>big appetites</span></div>
+        </div>
+        <div class="menu-tools">
+          <div class="menu-tabs" role="group" aria-label="Jump to a menu category">
+            <a class="menu-tab active" href="#breakfast">Breakfast</a>
+            <a class="menu-tab" href="#lunch">Kotas & lunch</a>
+            <a class="menu-tab" href="#supper">Supper</a>
+          </div>
+          <label class="menu-search"><span aria-hidden="true">⌕</span><input id="menu-search" type="search" placeholder="Find something lekker..." aria-label="Search the menu"><kbd>/</kbd></label>
+        </div>
+
+        <section class="menu-category" id="breakfast">
+          <div class="category-heading"><div><span class="category-kicker">EARLY STARTS</span><h3>Breakfast <em>corner</em></h3></div><p>Start the day on a good note.</p></div>
+          <div class="menu-grid">
+            <article class="food-card"><div class="food-photo"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Magwinya(Fatcakes).JPG" alt="Golden South African amagwinya fat cakes" loading="lazy"><span class="food-tag">LOCAL FAVOURITE</span></div><div class="food-details"><div class="food-title"><h4>Fatcake / Magwinya</h4><span class="price-tbc">Price to confirm</span></div><p>Fresh, golden fatcakes. Enjoy plain or ask about savoury fillings.</p><button class="add-button" data-name="Fatcake / Magwinya" type="button">Add to order <span aria-hidden="true">+</span></button></div></article>
+            <article class="food-card"><div class="food-photo"><img src="https://images.unsplash.com/photo-1544787219-7f47ccb76574?auto=format&fit=crop&w=1000&q=85" alt="A warm cup of tea" loading="lazy"></div><div class="food-details"><div class="food-title"><h4>Tea</h4><span class="price-tbc">Price to confirm</span></div><p>A comforting cup to go with your breakfast.</p><button class="add-button" data-name="Tea" type="button">Add to order <span aria-hidden="true">+</span></button></div></article>
+            <article class="food-card"><div class="food-photo"><img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=1000&q=85" alt="Freshly brewed coffee" loading="lazy"></div><div class="food-details"><div class="food-title"><h4>Coffee</h4><span class="price-tbc">Price to confirm</span></div><p>A fresh coffee for the morning commute or a quick break.</p><button class="add-button" data-name="Coffee" type="button">Add to order <span aria-hidden="true">+</span></button></div></article>
+          </div>
+        </section>
+
+        <section class="menu-category" id="lunch">
+          <div class="category-heading"><div><span class="category-kicker">LUNCH BREAK</span><h3>Kotas, plates <em>& more</em></h3></div><p>Big portions. Familiar kasi flavour.</p></div>
+          <div class="menu-grid">
+            <article class="food-card featured"><div class="food-photo"><img src="https://afternoonexpress.co.za/website/admin/UserFiles/Image/2023/Kota.jpg" alt="Loaded South African kota sandwich" loading="lazy"><span class="food-tag">KASI CLASSIC</span></div><div class="food-details"><div class="food-title"><h4>Classic Kota</h4><span class="price-tbc">Price to confirm</span></div><p>Quarter-loaf street-food goodness. Ask about available fillings.</p><button class="add-button" data-name="Classic Kota" type="button">Add to order <span aria-hidden="true">+</span></button></div></article>
+            <article class="food-card"><div class="food-photo"><img src="https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?auto=format&fit=crop&w=1000&q=85" alt="A hearty mince meal" loading="lazy"></div><div class="food-details"><div class="food-title"><h4>Mince Plate</h4><span class="price-tbc">Price to confirm</span></div><p>Homestyle mince with your choice of pap or another available starch.</p><button class="add-button" data-name="Mince Plate" type="button">Add to order <span aria-hidden="true">+</span></button></div></article>
+            <article class="food-card"><div class="food-photo"><img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=1000&q=85" alt="A hearty cooked meat plate" loading="lazy"></div><div class="food-details"><div class="food-title"><h4>Liver Plate</h4><span class="price-tbc">Price to confirm</span></div><p>Flavourful liver with pap and sides, subject to availability.</p><button class="add-button" data-name="Liver Plate" type="button">Add to order <span aria-hidden="true">+</span></button></div></article>
+            <article class="food-card"><div class="food-photo"><img src="https://images.unsplash.com/photo-1626082927389-6cd097cdc6ec?auto=format&fit=crop&w=1000&q=85" alt="Golden fried chicken" loading="lazy"></div><div class="food-details"><div class="food-title"><h4>Chicken Plate</h4><span class="price-tbc">Price to confirm</span></div><p>Chicken served with pap or another available side.</p><button class="add-button" data-name="Chicken Plate" type="button">Add to order <span aria-hidden="true">+</span></button></div></article>
+            <article class="food-card"><div class="food-photo"><img src="https://www.royco.co.za/sites/g/files/fnmzdf1866/files/2024-09/Easy%20Chakalaka_Pap%20%26%20Wors_0.png" alt="Boerewors with pap and chakalaka" loading="lazy"></div><div class="food-details"><div class="food-title"><h4>Wors & Pap</h4><span class="price-tbc">Price to confirm</span></div><p>Grilled wors with pap and a tasty side.</p><button class="add-button" data-name="Wors & Pap" type="button">Add to order <span aria-hidden="true">+</span></button></div></article>
+            <article class="food-card"><div class="food-photo"><img src="https://images.unsplash.com/photo-1529006557810-274b9b2fc783?auto=format&fit=crop&w=1000&q=85" alt="A shawarma wrap" loading="lazy"></div><div class="food-details"><div class="food-title"><h4>Shawarma</h4><span class="price-tbc">Price to confirm</span></div><p>A generously filled wrap with savoury meat and fresh toppings.</p><button class="add-button" data-name="Shawarma" type="button">Add to order <span aria-hidden="true">+</span></button></div></article>
+          </div>
+        </section>
+
+        <section class="menu-category" id="supper">
+          <div class="category-heading"><div><span class="category-kicker">WHEN THE SUN GOES DOWN</span><h3>Supper & <em>late plates</em></h3></div><p>For when the day runs long.</p></div>
+          <div class="menu-grid">
+            <article class="food-card"><div class="food-photo"><img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=1000&q=85" alt="A hearty beef supper plate" loading="lazy"></div><div class="food-details"><div class="food-title"><h4>Beef Stew & Pap</h4><span class="price-tbc">Price to confirm</span></div><p>A hearty supper plate with a comforting, slow-cooked style.</p><button class="add-button" data-name="Beef Stew & Pap" type="button">Add to order <span aria-hidden="true">+</span></button></div></article>
+            <article class="food-card"><div class="food-photo"><img src="https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?auto=format&fit=crop&w=1000&q=85" alt="A chicken curry supper" loading="lazy"></div><div class="food-details"><div class="food-title"><h4>Chicken Stew Plate</h4><span class="price-tbc">Price to confirm</span></div><p>Chicken in a rich savoury sauce with a choice of side.</p><button class="add-button" data-name="Chicken Stew Plate" type="button">Add to order <span aria-hidden="true">+</span></button></div></article>
+            <article class="food-card"><div class="food-photo"><img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=1000&q=85" alt="A hot takeaway supper" loading="lazy"></div><div class="food-details"><div class="food-title"><h4>Late-night Special</h4><span class="price-tbc">Ask for today's special</span></div><p>Ask the kitchen what hot plates are available tonight.</p><button class="add-button" data-name="Late-night Special" type="button">Add to order <span aria-hidden="true">+</span></button></div></article>
+          </div>
+        </section>
+        <p class="menu-disclaimer"><strong>A quick heads-up:</strong> Menu items and photos are for this ordering concept. Prices, portions, ingredients and availability still need to be confirmed by the KasiPlate business. Photos are illustrative, not a promise of the exact meal served.</p>
+        <p class="no-results" id="no-results" hidden>No matches yet. Try another search.</p>
       </div>
     </section>
-    <section class="order-section" id="order"><div class="wrap order-layout">
-      <div><span class="eyebrow red">YOUR FOOD LINE-UP</span><h2>Ready when <em>you are.</em></h2><p>Add meals from the menu and review your order here.</p><a class="text-link red-link" href="#menu">← Back to the menu</a></div>
-      <div class="order-card"><div class="order-card-head"><h3>Your order</h3><span id="order-count">0 items</span></div><div id="cart-items" class="cart-items"><p class="empty-cart">Your order is empty. Let's fix that.</p></div><div class="order-total"><span>Estimated total</span><strong id="cart-total">R0</strong></div><button class="btn btn-red checkout-button" id="checkout-button" type="button">Continue <span>→</span></button><p class="checkout-note">This preview does not process payments or send orders to a restaurant.</p></div>
-    </div></section>
 
-    <section class="how-section" id="how"><div class="wrap"><span class="eyebrow">EASY AS 1, 2, 3</span><h2>Good food. <em>Easy moves.</em></h2><div class="steps"><div><b>01</b><h3>Pick your plate</h3><p>Explore the menu and choose what you feel like eating.</p></div><div><b>02</b><h3>Add to your order</h3><p>Your selected meals and estimated total appear in your order.</p></div><div><b>03</b><h3>Confirm with the team</h3><p>Check availability, collection or delivery details directly with the business.</p></div></div></div></section>
+    <section class="order-section" id="order">
+      <div class="wrap order-layout">
+        <div class="order-intro"><span class="eyebrow red-eyebrow">YOUR FOOD LINE-UP</span><h2>Let's see what<br>you're <em>having.</em></h2><p>Add your picks from the menu. You can change quantities or remove items before copying your order summary.</p><a class="back-to-menu" href="#menu">← Back to the menu</a></div>
+        <div class="order-card">
+          <div class="order-card-head"><div><span class="category-kicker">THE GOOD STUFF</span><h3>Your order</h3></div><span class="item-count" id="order-count">0 items</span></div>
+          <div id="cart-items" class="cart-items" aria-live="polite"><p class="empty-cart">Nothing in here yet. Go find your favourite.</p></div>
+          <div class="order-total"><span>Estimated total</span><strong id="cart-total">Price to confirm</strong></div>
+          <p class="total-note" id="total-note">Prices have not been supplied yet. The business must confirm the final amount.</p>
+          <button class="btn btn-red checkout-button" id="checkout-button" type="button" disabled>Copy order summary <span aria-hidden="true">↗</span></button>
+          <p class="checkout-note" id="checkout-feedback" role="status">This preview does not take payment or send orders to a restaurant.</p>
+        </div>
+      </div>
+    </section>
 
-    <section class="contact-section" id="contact"><div class="wrap contact-inner"><span class="eyebrow">NEED A HAND?</span><h2>Let's talk <em>food.</em></h2><p>Questions about the menu or how the ordering preview works?</p><a class="btn btn-gold" href="#order">Review your order <span>↗</span></a></div></section>
+    <section class="how-section" id="how">
+      <div class="wrap"><span class="eyebrow red-eyebrow">NO COMPLICATED MOVES</span><h2>Three steps. <em>Sorted.</em></h2>
+        <div class="steps">
+          <article><b>01</b><h3>Pick your plate</h3><p>Explore the menu and choose what you're in the mood for.</p></article>
+          <article><b>02</b><h3>Build your order</h3><p>Your selected meals and quantities appear in your order summary.</p></article>
+          <article><b>03</b><h3>Confirm the details</h3><p>Check prices, availability and collection or delivery directly with the business.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="about-section" id="about">
+      <div class="wrap about-inner"><div class="about-mark" aria-hidden="true">KP<span>✳</span></div><div><span class="eyebrow red-eyebrow">ABOUT KASIPLATE</span><h2>Local flavour.<br><em>Easy ordering.</em></h2><p>KasiPlate is an ordering concept built around the everyday favourites that bring people together. The idea is simple: make it easy to browse, choose and prepare an order.</p></div></div>
+    </section>
   </main>
-  <p class="image-credits">Food photo references: <a href="https://afternoonexpress.co.za/recipes/full-house-kota/7366" target="_blank" rel="noopener">Afternoon Express</a> · <a href="https://www.royco.co.za/recipes/easy-chakalaka-pap-wors" target="_blank" rel="noopener">Royco</a> · <a href="https://unsplash.com" target="_blank" rel="noopener">Unsplash</a>.</p>\n  <footer><div class="wrap footer-inner"><a class="brand footer-brand" href="#home"><span class="brand-mark">K</span><span>Kasi<span class="brand-gold">Plate</span><small>GOOD FOOD. GOOD TIMES.</small></span></a><p>Made with local flavour in mind. <span>© 2026 KasiPlate</span></p></div></footer>
+
+  <div class="mobile-order-bar" id="mobile-order-bar" hidden><span><b id="mobile-cart-count">0</b> in your order</span><a href="#order">Review order <span aria-hidden="true">→</span></a></div>
+  <p class="image-credits">Food photo references: <a href="https://afternoonexpress.co.za/recipes/full-house-kota/7366" target="_blank" rel="noopener noreferrer">Afternoon Express</a> · <a href="https://www.royco.co.za/recipes/easy-chakalaka-pap-wors" target="_blank" rel="noopener noreferrer">Royco</a> · <a href="https://unsplash.com" target="_blank" rel="noopener noreferrer">Unsplash</a> · <a href="https://commons.wikimedia.org/" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a>.</p>
+  <footer><div class="wrap footer-inner"><a class="brand footer-brand" href="#home"><span class="brand-mark" aria-hidden="true">K</span><span class="brand-name">Kasi<span>Plate</span><small>PROPER FOOD. NO FUSS.</small></span></a><p>Made with local flavour in mind. <span>© 2026 KasiPlate</span></p><a class="back-top" href="#home">Back to top ↑</a></div></footer>
   <script src="script.js"></script>
 </body>
 </html>
