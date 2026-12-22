@@ -153,6 +153,9 @@ const menuCards = [...document.querySelectorAll(".food-card")];
 const menuSections = [...document.querySelectorAll(".menu-category")];
 const noResults = byId("no-results");
 
+const clearSearchButton = byId("clear-search");
+const searchStatus = byId("search-status");
+
 function filterMenu() {
   const term = searchInput.value.trim().toLowerCase();
   let visibleTotal = 0;
@@ -169,14 +172,27 @@ function filterMenu() {
     visibleTotal += sectionVisible;
   });
 
-  noResults.hidden = visibleTotal !== 0;
+  noResults.hidden = visibleTotal !== 0 || term.length === 0;
+  clearSearchButton.hidden = term.length === 0;
+  searchStatus.textContent = term
+    ? visibleTotal + (visibleTotal === 1 ? " menu item found." : " menu items found.")
+    : "";
 }
 
 searchInput.addEventListener("input", filterMenu);
+clearSearchButton.addEventListener("click", () => {
+  searchInput.value = "";
+  filterMenu();
+  searchInput.focus();
+});
 document.addEventListener("keydown", event => {
   if (event.key === "/" && !["INPUT", "TEXTAREA"].includes(document.activeElement.tagName)) {
     event.preventDefault();
     searchInput.focus();
+  }
+  if (event.key === "Escape" && document.activeElement === searchInput) {
+    searchInput.value = "";
+    filterMenu();
   }
 });
 
